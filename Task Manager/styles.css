@@ -1,0 +1,202 @@
+/* Basic reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+  color: #222;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* App container */
+.app {
+  max-width: 800px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px 24px 32px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+header p {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Form section */
+.task-form-section {
+  margin-bottom: 24px;
+  border-bottom: 1px solid #e2e2e2;
+  padding-bottom: 16px;
+}
+
+#taskForm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.form-row {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row label {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.form-row input[type="text"],
+.form-row select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+.form-row input[type="text"]:focus,
+.form-row select:focus {
+  outline: none;
+  border-color: #4a6cf7;
+  box-shadow: 0 0 0 1px rgba(74, 108, 247, 0.3);
+}
+
+.checkbox-row {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+#addTaskBtn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  background: #4a6cf7;
+  color: white;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background 0.2s ease;
+  align-self: flex-start;
+}
+
+#addTaskBtn:hover {
+  background: #3b57c3;
+}
+
+/* Task list */
+.task-list-section h2 {
+  margin: 16px 0;
+  font-size: 1.3rem;
+}
+
+/* Task card */
+.task {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+  background: #fafbff;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-name {
+  font-weight: 600;
+}
+
+.task-priority {
+  font-size: 0.8rem;
+  padding: 2px 8px;
+  border-radius: 999px;
+  color: #fff;
+}
+
+/* Priority colors (base CSS, not the important/completed styles) */
+.priority-high {
+  background: #e53935;
+}
+.priority-medium {
+  background: #fb8c00;
+}
+.priority-low {
+  background: #43a047;
+}
+
+.task-meta {
+  font-size: 0.8rem;
+  color: #777;
+}
+
+.task-actions {
+  margin-top: 4px;
+  display: flex;
+  gap: 6px;
+}
+
+.task-actions button {
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background: #f44336;
+  color: #fff;
+}
+
+.btn-toggle-complete {
+  background: #4caf50;
+  color: #fff;
+}
+
+.btn-toggle-important {
+  background: #c2185b;
+  color: #fff;
+}
+
+/* Responsive */
+@media (min-width: 600px) {
+  #taskForm {
+    flex-direction: row;
+  }
+
+  .form-row {
+    width: calc(50% - 6px);
+  }
+
+  .checkbox-row {
+    width: 100%;
+  }
+
+  .form-row:last-child {
+    width: auto;
+  }
+}
